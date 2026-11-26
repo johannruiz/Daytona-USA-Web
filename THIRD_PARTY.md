@@ -76,3 +76,30 @@ Vita GPU display buffering builds MIT libvita2d at
 `a8f15ab09d5233f0a4e4ad0e8f6ade0da888cbed` from
 https://github.com/xerpi/libvita2d. The source hash, small display-ring adapter
 and shipped license are documented in [the Vita dependency record](https://github.com/alphanu1/daytona-arcade-recomp/blob/82201ed63668c99a946120bd0b8010b8f9599259/platform/vita/THIRD_PARTY.md).
+
+
+## PeerJS 1.5.5 — separate multiplayer frontend
+
+- Upstream: https://github.com/peers/peerjs/tree/v1.5.5
+- Distribution: https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js
+- Version: 1.5.5 (pinned release; unmodified browser bundle).
+- License: MIT, retained in web/vendor/PEERJS-LICENSE.txt.
+- Bundle SHA256: 7604d8c31bec4f134b0d15c2d80b1d095ea18af005354f439f14291fcd7b4168.
+- Used only for browser WebRTC data connections and cloud signaling.
+- Cloud signaling is an external dependency, not included server software.
+
+## Web runtime performance adaptation
+
+The existing BSD-3-Clause MAME-derived CommBoard adaptation now skips unused
+deadline clock reads when frame synchronization is disabled. The existing runtime
+callback-slot reuse path is enabled for the web build. These changes are installed
+by scripts/apply_runtime_optimizations.py; no third-party dependency was added.
+
+## Experimental centralized communication
+
+The separate native/ sources preserve the MAME-derived board notices. Central sampling, room-provided IDs, local FG delivery and JavaScript distribution are additional experimental adaptations. The original board firmware is not executed, and this mode is not hardware-equivalent. No new linked third-party library is introduced.
+
+
+## VT323 — race name overlay
+
+VT323 Regular, unmodified TrueType font, from https://github.com/google/fonts/tree/main/ofl/vt323 . Copyright 2011 The VT323 Project Authors. Licensed under SIL Open Font License 1.1; font and complete license are shipped in fonts/VT323-Regular.ttf and fonts/VT323-OFL.txt. Used only by the frontend race name overlay.

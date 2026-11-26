@@ -1,0 +1,28 @@
+.wheel-setup-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.75fr);gap:24px;align-items:start}
+#experimentalPanel{container:wheel-setup / inline-size}
+@container wheel-setup (max-width:760px){.wheel-setup-grid{grid-template-columns:1fr}}
+.wheel-input-section,.wheel-feedback-card{min-width:0}
+.wheel-input-section>h3,.wheel-feedback-card h3{font-size:16px;margin:0 0 10px;font-weight:800}
+.wheel-step{display:inline-grid;place-items:center;width:24px;height:24px;border:1px solid #c9c8be;border-radius:50%;margin-right:7px;font-size:12px;color:#77776b}
+.wheel-feedback-card{padding:20px;border:1px solid #cbc9bf;border-radius:6px;background:linear-gradient(150deg,#fff,#f4f3ed)}
+.wheel-feedback-card header{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.wheel-feedback-card header h3{margin:0}.wheel-force-status{font-size:10px;letter-spacing:.06em;font-weight:800;padding:6px 8px;border-radius:3px;background:#e9e8e1;color:#66665d}
+.wheel-force-status.connected{background:#e3eee6;color:#326345}
+.wheel-feedback-intro{color:#737368;font-size:13px;line-height:1.6;margin:12px 0 18px}
+.wheel-feedback-card .setting-toggle{margin:16px 0}.wheel-feedback-card .setting-toggle small{max-width:220px}
+.wheel-device-row{display:flex;align-items:center;gap:8px}.wheel-device-row select{min-width:0;flex:1;width:100%;min-height:44px;border:1px solid #bdbdb4;border-radius:4px;background:#fff;padding:8px 10px;font:12px Arial,sans-serif;text-overflow:ellipsis}.wheel-device-row button{min-height:44px;border:1px solid #bdbdb4;border-radius:4px;background:#fff;color:#25251e;padding:8px 12px;font-size:12px;font-weight:700;cursor:pointer}
+.wheel-device-row button:hover,.wheel-mapping-row button.detecting{background:#fff8c9;border-color:#c5a719}.wheel-device-row button.detecting{background:#ffe12e;border-color:#b39913}.wheel-mapping-row button.detecting{outline:2px solid #c5a719;outline-offset:2px}
+.wheel-detection-status{font-size:12px;color:#656559;min-height:18px}.wheel-detection-status.detecting{color:#8b4b00;font-weight:700}
+@media(max-width:900px){.wheel-setup-grid{grid-template-columns:1fr}.wheel-feedback-card{padding:18px}.wheel-feedback-card .setting-toggle small{max-width:none}}
+@media(max-width:520px){#menuDialog .wheel-device-row select{font-size:16px}}
+
+
+/* Force feedback through Arcade FFB Helper (ffb-helper-ui.js, v1.0.1) */
+.ffb-helper-state{display:flex;align-items:flex-start;gap:8px;margin:10px 2px 0}
+.ffb-helper-state p{margin:0;font-size:12px;line-height:1.6;color:#656559}
+.ffb-helper-dot{flex:none;width:8px;height:8px;margin-top:6px;border-radius:50%;background:#bcbcb2}
+.ffb-helper[data-state=connected] .ffb-helper-dot{background:#2f9d5b;box-shadow:0 0 0 3px #2f9d5b22}
+.ffb-helper[data-state=connecting] .ffb-helper-dot,.ffb-helper[data-state=waiting] .ffb-helper-dot,.ffb-helper[data-state=nowheel] .ffb-helper-dot{background:#d29a00}
+.ffb-helper-links{display:flex;gap:16px;flex-wrap:wrap;margin:8px 2px 0 18px;font-size:12px}
+.ffb-helper-links a{color:#a40909;font-weight:700}
+.ffb-helper-links a[hidden]{display:none}

@@ -1,8 +1,26 @@
-# Web port dependency and attribution scope
+# Licenses and third-party components
+
+This project's original work, the web port, is licensed under the Apache
+License 2.0 (`LICENSE`); see `NOTICE` for the required attribution. The game
+engine is built from daytona-arcade-recomp by Ben Templeman and contributors,
+which keeps its BSD-3-Clause license and copyright notice in
+`licenses/daytona-arcade-recomp-BSD-3-Clause.txt`. Every component below keeps
+its own license and notices.
+
+| Component | License | Notice in this repository |
+| --- | --- | --- |
+| daytona-arcade-recomp (engine runtime, recompiler output) | BSD-3-Clause | `licenses/daytona-arcade-recomp-BSD-3-Clause.txt` |
+| MAME-derived code and research (via daytona-arcade-recomp) | BSD-3-Clause | file headers upstream; see the record below |
+| ymfm, Berkeley SoftFloat 3e (linked into the engine) | BSD-3-Clause | see the record below |
+| daytona-utils / LiveStats, Ariane Fugmann (spectator reference) | MIT | `licenses/daytona-utils-MIT.txt` |
+| PeerJS 1.5.5 | MIT | `vendor/PEERJS-LICENSE.txt` |
+| VT323 font | SIL OFL 1.1 | `fonts/VT323-OFL.txt` |
+
+## Web port dependency and attribution scope
 
 This web integration adapts the BSD-3-Clause upstream runtime and SDL_GPU polygon projection/shader rules. It uses Emscripten 4.0.23 as a build tool and Playwright 1.62.1 (Apache-2.0) as a development test tool; Playwright is not shipped as an application dependency. The active browser engine dependencies include Berkeley SoftFloat and ymfm at the pins below. SDL, ImGui and platform-specific tools in the upstream record are not linked into this browser build.
 
-The frontend logo is a user-supplied SEGA/Daytona brand asset, separate from the software license; see NOTICE.md. No ROM, generated game program or compiled engine is included in the prepared community source archive.
+The frontend logo is a user-supplied SEGA/Daytona brand asset, separate from the software license; see `NOTICE`. No ROM, generated game program or compiled engine is included in the prepared community source archive.
 
 The record below comes from the pinned upstream project. File paths, tools, fetched components and platform descriptions refer to that upstream checkout, not to the layout or supported targets of this web-only port. Preserve these notices when incorporating upstream code.
 
@@ -10,7 +28,9 @@ The record below comes from the pinned upstream project. File paths, tools, fetc
 
 # Third-party components
 
-This project's own code is under the BSD-3-Clause licence (`LICENSE`). The
+In this upstream record, "this project" is daytona-arcade-recomp and `LICENSE`
+is its BSD-3-Clause license, kept here in
+`licenses/daytona-arcade-recomp-BSD-3-Clause.txt`. Its own code is under that licence. The
 code below keeps its own licence and notices; every component linked into the
 game is under a licence compatible with it (BSD, zlib, MIT, public domain).
 
@@ -83,7 +103,7 @@ and shipped license are documented in [the Vita dependency record](https://githu
 - Upstream: https://github.com/peers/peerjs/tree/v1.5.5
 - Distribution: https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js
 - Version: 1.5.5 (pinned release; unmodified browser bundle).
-- License: MIT, retained in web/vendor/PEERJS-LICENSE.txt.
+- License: MIT, retained in vendor/PEERJS-LICENSE.txt.
 - Bundle SHA256: 7604d8c31bec4f134b0d15c2d80b1d095ea18af005354f439f14291fcd7b4168.
 - Used only for browser WebRTC data connections and cloud signaling.
 - Cloud signaling is an external dependency, not included server software.
@@ -103,3 +123,9 @@ The separate native/ sources preserve the MAME-derived board notices. Central sa
 ## VT323 — race name overlay
 
 VT323 Regular, unmodified TrueType font, from https://github.com/google/fonts/tree/main/ofl/vt323 . Copyright 2011 The VT323 Project Authors. Licensed under SIL Open Font License 1.1; font and complete license are shipped in fonts/VT323-Regular.ttf and fonts/VT323-OFL.txt. Used only by the frontend race name overlay.
+
+## daytona-utils (LiveStats) — spectator reference
+
+https://github.com/SailorSat/daytona-utils by Ariane Fugmann, MIT. Its LiveStats client and
+Daytona RAM offsets were the reference for the spectator camera and race data. The MIT notice
+is kept in `licenses/daytona-utils-MIT.txt`.

@@ -1,0 +1,56 @@
+Daytona USA Web
+Copyright 2026 Johann Ruiz
+
+This product includes software developed by Johann Ruiz
+(Daytona USA Web, https://johannruiz.github.io/Daytona-USA-Web/).
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Attribution: any work that uses, copies, modifies or is based on this
+project must keep this NOTICE file, or its attribution text, in its source
+and in its documentation, about box or credits, as required by section 4(d)
+of the Apache License 2.0. Please credit it as:
+
+    Daytona USA Web by Johann Ruiz
+
+Scope
+-----
+The Apache License 2.0 covers the original work in this project only: the
+web port (browser frontend, multiplayer, spectators, renderers, input, force
+feedback and the engine's web bridge). Third-party components keep their own
+licenses and notices; see THIRD_PARTY.md and the licenses/ folder. Main
+components:
+
+- daytona-arcade-recomp, Ben Templeman and contributors (BSD-3-Clause):
+  the recompiled board runtime the game engine is built from. Its license
+  and copyright notice are kept in
+  licenses/daytona-arcade-recomp-BSD-3-Clause.txt.
+- MAME-derived parts (BSD-3-Clause), carried by daytona-arcade-recomp:
+  i960, TGP, Model 2 board, video, communication board and MultiPCM
+  research and code. See THIRD_PARTY.md.
+- ymfm, Aaron Giles (BSD-3-Clause), and Berkeley SoftFloat 3e
+  (BSD-3-Clause), linked into the engine.
+- daytona-utils (LiveStats), Ariane Fugmann (MIT): reference for the
+  spectator camera and the game's RAM offsets.
+  licenses/daytona-utils-MIT.txt.
+- PeerJS 1.5.5, Michelle Bu and Eric Zhang (MIT):
+  vendor/PEERJS-LICENSE.txt.
+- VT323 font, The VT323 Project Authors (SIL Open Font License 1.1):
+  fonts/VT323-OFL.txt.
+
+Contributions by gareth10203 (pull requests #2 and #3 of the former
+Daytona-USA-Web-multiplayer-test repository) were made under the
+BSD-3-Clause license and keep it; see CONTRIBUTORS.md.
+
+Game and assets
+---------------
+Daytona USA and the SEGA names, trademarks, logos, original artwork, ROM
+data and game programs belong to SEGA and are not licensed by this project.
+No ROM is included: each player supplies their own. The compiled engine
+contains game program instructions recompiled from the ROM; the game itself
+is read from the player's ROM at run time. The logo shown in the menu is a
+SEGA/Daytona brand asset, separate from the software license; this notice
+is not a grant of permission for it.
+
+This is an independent community port. No endorsement by or affiliation
+with SEGA or the upstream authors is implied.

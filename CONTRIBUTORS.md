@@ -19,8 +19,10 @@ These contributions were adapted into the current runtime with explicit device
 pairing, gameplay safety gates, serialized/cancellable tests and a revised UI.
 In 53.8.62 the WebHID providers and HID diagnostics were retired in favour of
 Arcade FFB Helper; the direct drive-board force helpers remain in the engine
-bridge. The original project and third-party license notices remain in LICENSE,
-NOTICE.md and THIRD_PARTY.md.
+bridge. These contributions were made under the BSD-3-Clause license and keep it;
+since 1.0.1 the project's own work is under the Apache License 2.0 (LICENSE,
+NOTICE). The upstream and third-party license notices remain in licenses/,
+vendor/, fonts/ and THIRD_PARTY.md.
 
 ## G29 compatibility reference (53.8.42)
 
